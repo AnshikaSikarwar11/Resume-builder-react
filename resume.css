@@ -1,0 +1,117 @@
+/* Form Section */
+input {
+  width: 100%;
+  max-width: 500px;
+  display: block;
+  margin: 12px auto;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Resume Layout */
+.resume {
+  display: flex;
+  width: 90%;
+  max-width: 1200px;
+  margin: 30px auto;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.resume-left {
+  width: 30%;
+  background: #2c3e50;
+  color: white;
+  padding: 30px;
+}
+
+.resume-left h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.resume-left p {
+  margin: 12px 0;
+  word-wrap: break-word;
+}
+
+.resume-right {
+  width: 70%;
+  padding: 30px;
+}
+
+.resume-right h2 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 5px;
+}
+
+.resume-right p {
+  line-height: 1.6;
+  text-align: justify;
+}
+
+/* Table Alignment */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table th,
+table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+table th {
+  background: #3498db;
+  color: white;
+}
+
+/* Skills */
+.skills-list {
+  padding-left: 20px;
+}
+
+.skills-list li {
+  margin: 8px 0;
+  padding: 10px;
+  background: #ecf0f1;
+  border-radius: 5px;
+}
+
+/* Projects */
+.project-list {
+  padding-left: 20px;
+}
+
+.project-list li {
+  margin: 8px 0;
+  padding: 10px;
+  background: #f8f9fa;
+  border-left: 4px solid #3498db;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .resume {
+    flex-direction: column;
+  }
+
+  .resume-left,
+  .resume-right {
+    width: 100%;
+  }
+}
